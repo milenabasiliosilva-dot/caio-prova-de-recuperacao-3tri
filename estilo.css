@@ -1,0 +1,56 @@
+/* 1. Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ded7ff;
+    color: #7f03eb;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    background-color: #fa91f3;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+h2 {
+    color: #1e3a8a;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 8px;
+}
+
+
+p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+
+ul {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+
+footer {
+    background-color: #f762ef;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    
+}
+img {
+    align-items: center;
+}
